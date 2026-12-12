@@ -1,6 +1,6 @@
 cask "orrisdev-host" do
-  version "0.1.0,3"
-  sha256 "33e0d6e7133fc6814b32114bd3fa741dfdf014c744d9e1d971309924032797e4"
+  version "0.1.0,4"
+  sha256 "e21b600986ddfbfe1699ada9048fac3c46ff70c97c20159deef9ba33a1556ea7"
 
   url "https://github.com/OrrisDev/homebrew-tap/releases/download/orrisdev-host-v#{version.csv.first}-build#{version.csv.second}/OrrisDevHost-#{version.csv.first}-build#{version.csv.second}.dmg"
   name "OrrisDev Host"
